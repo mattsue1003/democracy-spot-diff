@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大家來找碴・台灣民主路｜找出 5 個不一樣，再看當年的影像</title>
+<meta name="description" content="1977 到 2000 年台灣民主化的 12 個關鍵時刻：先玩大家來找碴，找到 5 個不一樣，再看一分鐘左右的影片和事件帶來的影響。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eee8da;--card:#fbf8f0;--ink:#1f1d1a;--ink2:#55504a;--red:#b3261e;--gold:#d9a72e;--teal:#223f6b;--line:#cfc6b2}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#cfc8b8;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink)}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;background:var(--paper);
+ background-image:repeating-linear-gradient(0deg,rgba(31,29,26,.03) 0 1px,transparent 1px 6px)}
+.serif{font-family:"Noto Serif TC","Songti TC",serif}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:disabled{opacity:.35;cursor:default}
+.view{position:absolute;inset:0;display:none}.view.on{display:block}
+.btn{height:76px;padding:0 30px;border-radius:12px;font-size:32px;font-weight:900;background:var(--card);border:3px solid var(--ink);box-shadow:4px 5px 0 var(--ink);transition:transform .08s;white-space:nowrap}
+.btn:active:not(:disabled){transform:translate(3px,4px);box-shadow:1px 1px 0 var(--ink)}
+.btn.pri{background:var(--teal);color:#fff}
+.btn.gold{background:var(--gold)}
+.btn.sm{height:60px;font-size:26px;padding:0 20px}
+/* 首頁 */
+#home .ttl{position:absolute;left:64px;top:52px;width:660px}
+#home .kick{display:inline-block;border:3px solid var(--ink);font-size:26px;font-weight:900;padding:6px 18px;letter-spacing:5px;background:var(--gold)}
+#home h1{font-size:92px;line-height:1.12;font-weight:900;margin-top:20px;letter-spacing:2px}
+#home h1 em{font-style:normal;color:var(--red)}
+#home .sub{font-size:32px;font-weight:700;color:var(--ink2);margin-top:18px;line-height:1.45}
+.how{position:absolute;left:64px;top:508px;width:660px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.how div{display:flex;align-items:center;gap:14px;background:var(--card);border:2.5px solid var(--ink);padding:14px 14px;font-size:26px;font-weight:700;line-height:1.25}
+.how b{flex:0 0 48px;height:48px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:27px}
+.hbtn{position:absolute;left:64px;top:756px;display:flex;gap:18px;align-items:center}
+#grid{position:absolute;left:770px;top:46px;width:786px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 18px}
+.tile{height:158px;background:var(--card);border:3px solid var(--ink);box-shadow:4px 5px 0 var(--ink);position:relative;overflow:hidden;text-align:left}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tile span{position:absolute;left:0;top:0;background:var(--ink);color:var(--paper);font-size:24px;font-weight:900;padding:2px 12px}
+.tile small{position:absolute;left:0;right:0;bottom:0;background:rgba(31,29,26,.84);color:#fff;font-size:27px;font-weight:900;padding:5px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile i{position:absolute;right:8px;top:8px;font-style:normal;border:3px solid var(--red);color:var(--red);background:rgba(255,253,247,.92);font-size:22px;font-weight:900;padding:0 8px;transform:rotate(-4deg);display:none}
+.tile.ok i{display:block}
+#home .foot{position:absolute;left:770px;width:786px;bottom:30px;font-size:22px;color:var(--ink2);line-height:1.5;font-weight:500}
+#home .foot a{color:var(--red);font-weight:700;cursor:pointer;text-decoration:underline}
+/* 找碴 */
+#bar{position:absolute;left:32px;right:32px;top:20px;height:68px;display:flex;align-items:center;gap:20px}
+#no{font-size:42px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#no span{color:var(--red);margin-right:14px}
+#cnt{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:32px;font-weight:900;white-space:nowrap}
+#cnt i{width:38px;height:38px;border-radius:50%;border:4px solid var(--ink);background:var(--card)}
+#cnt i.on{background:var(--red);border-color:var(--red)}
+#cnt b{margin-left:8px;min-width:96px}
+#pics{position:absolute;left:32px;top:100px;width:1536px;height:580px;display:flex;gap:16px}
+.pic{width:760px;height:576px;background:#fff;padding:10px;border:2px solid var(--ink);box-shadow:5px 7px 0 rgba(51,38,27,.85);position:relative}
+.pic .w{position:relative;width:736px;height:552px;overflow:hidden;cursor:crosshair}
+.pic img{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.pic .lb{position:absolute;left:18px;top:18px;background:var(--ink);color:#fff;font-size:24px;font-weight:900;padding:3px 12px;z-index:3;pointer-events:none}
+.mk{position:absolute;border:6px solid var(--red);border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.85),inset 0 0 0 3px rgba(255,255,255,.85);pointer-events:none;animation:pop .35s ease-out}
+.mk.rv{border-style:dashed;border-color:var(--teal)}
+@keyframes pop{0%{transform:scale(1.8);opacity:0}100%{transform:scale(1);opacity:1}}
+.hn{position:absolute;border:7px solid var(--gold);border-radius:50%;pointer-events:none;animation:hn .9s ease-in-out 3}
+@keyframes hn{0%,100%{transform:scale(1.5);opacity:.2}50%{transform:scale(1);opacity:1}}
+.no{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;pointer-events:none;animation:no .9s forwards}
+.no:before,.no:after{content:"";position:absolute;left:30px;top:0;width:10px;height:70px;background:#fff;border:2px solid var(--ink);border-radius:4px;transform:rotate(45deg)}
+.no:after{transform:rotate(-45deg)}
+@keyframes no{0%{opacity:0;transform:scale(.4)}20%{opacity:1;transform:scale(1)}75%{opacity:1}100%{opacity:0}}
+#yay{position:absolute;left:50%;top:330px;transform:translate(-50%,-50%) rotate(-4deg);z-index:20;border:8px solid var(--red);color:var(--red);background:rgba(255,253,247,.95);font-size:84px;font-weight:900;padding:12px 44px;letter-spacing:6px;font-family:"Noto Serif TC",serif;display:none;pointer-events:none}
+#yay.on{display:block;animation:pop .4s ease-out}
+#low{position:absolute;left:32px;right:32px;top:700px;height:172px;display:flex;gap:20px}
+#scene{flex:1;min-width:0;background:var(--card);border:3px solid var(--ink);box-shadow:5px 6px 0 rgba(51,38,27,.85);display:flex;align-items:center;gap:20px;padding:0 26px;cursor:zoom-in}
+#scene .lb{flex:0 0 auto;font-size:26px;font-weight:900;color:#fff;background:var(--red);padding:6px 14px;letter-spacing:4px}
+#scene .tx{flex:1;min-width:0;height:150px;display:flex;align-items:center;font-size:40px;font-weight:700;line-height:1.3;overflow:hidden}
+#ctl{flex:0 0 600px;display:grid;grid-template-columns:1fr 1fr;gap:16px 16px;align-content:center}
+#ctl .btn{height:72px;padding:0 14px}
+#bGoAns{grid-column:1/3}
+#bGoAns.ready{animation:glow 1.1s ease-in-out infinite}
+@keyframes glow{50%{background:#2f5a96;transform:scale(1.02)}}
+/* 答案 */
+#ans{position:absolute;left:0;right:0;top:96px;bottom:0;display:none}
+#play.rev #ans{display:block}#play.rev #pics,#play.rev #low,#play.rev #cnt{display:none}
+#tv{position:absolute;left:32px;top:4px;width:912px;height:513px;background:#111;border:4px solid var(--ink);overflow:hidden;box-shadow:6px 7px 0 rgba(51,38,27,.85)}
+#vid,#vid iframe{width:100%;height:100%;display:block}
+#msg{position:absolute;left:0;right:0;bottom:0;background:rgba(168,69,47,.95);color:#fff;font-size:26px;font-weight:700;padding:10px;text-align:center;display:none}
+#vsrc{position:absolute;left:32px;top:524px;width:912px;height:30px;font-size:20px;color:var(--ink2);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#talk{position:absolute;left:32px;top:560px;width:912px;height:118px}
+#side{position:absolute;left:972px;top:0;width:596px;height:678px;display:flex;flex-direction:column;gap:12px}
+#seal{display:flex;align-items:center;gap:14px}
+#seal b{border:4px solid var(--red);color:var(--red);font-size:28px;font-weight:900;letter-spacing:2px;padding:2px 14px;transform:rotate(-3deg);background:rgba(255,253,247,.7);white-space:nowrap}
+#seal span{font-size:22px;font-weight:700;color:var(--ink2);line-height:1.25;min-width:0}
+#ttl{flex:0 0 92px;display:flex;align-items:center;font-size:74px;font-weight:900;line-height:1.08;font-family:"Noto Serif TC",serif;overflow:hidden;white-space:nowrap}
+.box{background:var(--card);border:3px solid var(--ink);padding:10px 18px;display:flex;flex-direction:column;cursor:zoom-in;min-height:0}
+.box small{font-size:22px;font-weight:900;color:var(--red);letter-spacing:3px}
+.box div{flex:1;min-height:0;overflow:hidden;display:flex;align-items:safe center;font-size:32px;font-weight:700;line-height:1.38}
+#fact{flex:1.25}#imp{flex:1}
+#imp small{color:var(--teal)}
+#abtn{position:absolute;left:32px;right:32px;top:700px;display:flex;gap:12px;align-items:center}
+#abtn .sp{flex:1}#stv{font-size:22px;font-weight:700;color:var(--ink2);min-width:92px;text-align:center}#abtn .btn{padding:0 18px}
+#stage.big #tv{left:0;top:-96px;width:1600px;height:900px;border:0;z-index:50}
+#small{position:absolute;right:30px;top:24px;z-index:60;display:none}#stage.big #small{display:block}
+/* 放大 */
+#zoom{position:absolute;inset:0;background:rgba(30,22,15,.9);display:none;z-index:80;cursor:zoom-out;place-items:center}
+#zoom.on{display:grid}
+#zt{width:1400px;height:660px;background:var(--card);border:5px solid var(--ink);padding:50px 70px;display:flex;align-items:center;font-size:96px;line-height:1.38;font-weight:700;overflow:hidden;white-space:pre-line}
+#zoom .x{position:absolute;right:40px;top:30px;color:#fff;font-size:30px;font-weight:700}
+/* 出處 */
+#cred{padding:56px 64px;overflow:auto}
+#cred h2{font-size:54px;font-weight:900;margin-bottom:10px}
+#cred p{font-size:23px;line-height:1.6;color:var(--ink2);margin-bottom:12px}
+#cl{columns:2;column-gap:40px;font-size:18px;line-height:1.5}
+#cl div{break-inside:avoid;margin-bottom:12px}#cl b{font-size:20px}#cl a{color:var(--ink)}
+#cred .btn{position:absolute;right:60px;top:46px}
+</style></head><body>
+<div id="stage">
+ <section id="home" class="view on">
+  <div class="ttl"><div class="kick">台灣民主路 1977–2000</div>
+   <h1 class="serif">大家來<em>找碴</em><br>民主的腳步</h1>
+   <div class="sub">每張圖藏著 5 個不一樣。全部找到，就能看當年的影像，認識這件大事帶來的改變。</div></div>
+  <div class="how"><div><b>1</b>左右兩張圖比一比</div><div><b>2</b>點不一樣的地方</div><div><b>3</b>找不到按「提示」</div><div><b>4</b>看影片，聊一聊</div></div>
+  <div class="hbtn"><button class="btn pri" id="bGo">▶ 開始</button><button class="btn sm" id="bReset">重新計算</button></div>
+  <div id="grid"></div>
+  <div class="foot">點任何一格可以直接玩那一題。左右兩張圖都可以點；空白鍵或 → 下一步，H 提示。<br>插圖為 AI 繪製的情境圖，不是當年照片。<a id="bCred">資料與影片出處</a></div>
+ </section>
+ <section id="play" class="view">
+  <div id="bar"><button class="btn sm" id="bHome">◀ 目錄</button><div id="no"></div><div id="cnt"></div></div>
+  <div id="pics"><div class="pic"><span class="lb">原圖</span><div class="w" data-s="0"><img id="ia" alt=""></div></div><div class="pic"><span class="lb">找不同</span><div class="w" data-s="1"><img id="ib" alt=""></div></div></div>
+  <div id="yay">5 個全部找到！</div>
+  <div id="low"><div id="scene"><div class="lb">場景</div><div class="tx"></div></div>
+   <div id="ctl"><button class="btn gold" id="bHint">提示一個</button><button class="btn" id="bShow">公布答案</button><button class="btn pri" id="bGoAns">看這件大事 ▶</button></div></div>
+  <div id="ans">
+   <div id="tv"><div id="vid"></div><div id="msg"></div></div><div id="vsrc"></div>
+   <div class="box" id="talk"><small>聊一聊</small><div></div></div>
+   <div id="side"><div id="seal"><b></b><span></span></div><div id="ttl"></div>
+    <div class="box" id="fact"><small>發生了什麼</small><div></div></div>
+    <div class="box" id="imp"><small>帶來的影響</small><div></div></div></div>
+   <div id="abtn"><button class="btn sm" id="bBack">◀ 回找碴圖</button><button class="btn gold" id="bRe">↻ 再看一次</button><button class="btn" id="bBig">⤢ 影片放大</button><span class="sp"></span><button class="btn sm" id="bEar">◀ 早 5 秒</button><span id="stv"></span><button class="btn sm" id="bLate">晚 5 秒 ▶</button><button class="btn pri" id="bNx">下一題 ▶</button></div>
+   <button class="btn sm" id="small">✕ 縮小影片</button>
+  </div>
+ </section>
+ <section id="cred" class="view"><button class="btn sm" id="bCb">◀ 回首頁</button><h2 class="serif">資料與影片出處</h2>
+  <p>插圖：以 Google Gemini（Nano Banana 3）繪製的情境插畫，人物皆為虛構的一般民眾，不是當年照片；每組圖的 5 個差異都用程式逐點比對確認。</p>
+  <p>影片：皆為 YouTube 嵌入播放，著作權屬原頻道，只播放其中約一分鐘的片段。事件說明整理自下列公開資料，內容以史實為準、不評論政黨立場。</p><div id="cl"></div></section>
+ <div id="zoom"><span class="x">點一下關閉</span><div id="zt"></div></div>
+</div>
+<script>
+const DATA=__DATA__;const S=DATA.items,K="dspot.";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const stage=$("#stage");let SC=1;
+function fit(){SC=Math.min(innerWidth/1600,innerHeight/900);stage.style.transform=`scale(${SC}) translate(-50%,-50%)`}
+addEventListener("resize",fit);fit();
+let done=new Set(JSON.parse(localStorage.getItem(K+"done")||"[]")),cur=+(localStorage.getItem(K+"cur")||0),found=new Set(),shown=false,rev=false;
+if(!(cur>=0&&cur<S.length))cur=0;
+let off=JSON.parse(localStorage.getItem(K+"off")||"{}");
+const ST=i=>Math.max(0,S[i].st+(off[S[i].yt]||0));
+function save(){localStorage.setItem(K+"done",JSON.stringify([...done]));localStorage.setItem(K+"cur",cur)}
+function show(v){$$(".view").forEach(x=>x.classList.toggle("on",x.id===v))}
+function fitText(el,max,min){let f=max;el.style.fontSize=f+"px";while(f>min&&(el.scrollHeight>el.clientHeight+1||el.scrollWidth>el.clientWidth+1)){f-=2;el.style.fontSize=f+"px"}}
+function yr(a){return a.yr.replace(/\s*年$/,"")}
+function home(){kill();stage.classList.remove("big");$("#zoom").classList.remove("on");show("home");const g=$("#grid");g.innerHTML="";
+ S.forEach((a,i)=>{const b=document.createElement("button");b.className="tile"+(done.has(i)?" ok":"");b.innerHTML=`<img src="img/th/${a.im}.jpg" alt=""><span>${yr(a)}</span><i>看過</i><small>${a.t}</small>`;b.onclick=()=>open(i);g.appendChild(b)})}
+function nextUndone(){for(let i=0;i<S.length;i++)if(!done.has(i))return i;return 0}
+$("#bGo").onclick=()=>open(nextUndone());
+$("#bReset").onclick=()=>{done.clear();cur=0;save();home()};
+$("#bCred").onclick=()=>{show("cred");$("#cl").innerHTML=S.map(a=>`<div><b>${yr(a)}　${a.t}</b><br>影片：<a href="https://www.youtube.com/watch?v=${a.yt}" target="_blank" rel="noopener">${a.vt}</a>（${fmt(a.st)} 起約 ${a.len} 秒）<br>資料：${a.src.map(s=>`<a href="${s.url}" target="_blank" rel="noopener">${s.name}</a>`).join("、")}</div>`).join("")};
+$("#bCb").onclick=home;$("#bHome").onclick=home;
+function fmt(s){return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
+function open(i){cur=i;found=new Set();shown=false;rev=false;save();kill();show("play");stage.classList.remove("big");
+ const a=S[i];$("#ia").src=`img/${a.im}_a.jpg`;$("#ib").src=`img/${a.im}_b.jpg`;
+ $$(".mk,.hn,.no").forEach(x=>x.remove());$("#yay").classList.remove("on");
+ $("#no").innerHTML=`<span>第 ${i+1} 題</span>${yr(a)}　${a.t}`;
+ const t=$("#scene .tx");t.textContent=a.scene;fitText(t,44,28);
+ render();prep(a)}
+function render(){const a=S[cur];$("#play").classList.toggle("rev",rev);
+ $("#cnt").innerHTML="找到 "+a.sp.map((_,j)=>`<i class="${found.has(j)?"on":""}"></i>`).join("")+`<b>${found.size} / ${a.sp.length}</b>`;
+ const all=found.size===a.sp.length;
+ $("#bHint").disabled=all||shown;$("#bShow").disabled=all||shown;
+ $("#bGoAns").classList.toggle("ready",all||shown);
+ $("#bGoAns").textContent=(all||shown)?"看這件大事 ▶":"直接看這件大事 ▶";
+ if(rev)renderAns()}
+function ring(cls,j){const a=S[cur],s=a.sp[j];$$(".pic .w").forEach(w=>{const d=document.createElement("div");d.className=cls;const R=Math.max(s.r,.035)*1.08;
+ d.style.left=(s.x-R)*100+"%";d.style.top=(s.y-R*4/3)*100+"%";d.style.width=2*R*100+"%";d.style.height=2*R*4/3*100+"%";d.dataset.j=j;w.appendChild(d);
+ if(cls==="hn")setTimeout(()=>d.remove(),2800)})}
+function hit(e){if(rev||shown)return;const a=S[cur],w=e.currentTarget,r=w.getBoundingClientRect();
+ const nx=(e.clientX-r.left)/r.width,ny=(e.clientY-r.top)/r.height;let best=-1,bd=9;
+ a.sp.forEach((s,j)=>{if(found.has(j))return;const d=Math.hypot(nx-s.x,(ny-s.y)*.75)/Math.max(s.r*1.1,.045);if(d<1&&d<bd){bd=d;best=j}});
+ if(best>=0){if(a.sp.some((s,j)=>found.has(j)&&Math.hypot(nx-s.x,(ny-s.y)*.75)<s.r*.6)&&bd>.8)return;
+  found.add(best);$$(`.hn[data-j="${best}"]`).forEach(x=>x.remove());ring("mk",best);render();
+  if(found.size===a.sp.length){const y=$("#yay");y.classList.add("on");setTimeout(()=>y.classList.remove("on"),1800)}}
+ else{if(a.sp.some(s=>Math.hypot(nx-s.x,(ny-s.y)*.75)<Math.max(s.r*1.1,.045)))return;
+  const x=document.createElement("div");x.className="no";x.style.left=nx*100+"%";x.style.top=ny*100+"%";w.appendChild(x);setTimeout(()=>x.remove(),950)}}
+$$(".pic .w").forEach(w=>w.addEventListener("click",hit));
+function hint(){const a=S[cur];if(rev||shown)return;const left=a.sp.map((_,j)=>j).filter(j=>!found.has(j));if(!left.length)return;
+ $$(".hn").forEach(x=>x.remove());ring("hn",left[Math.floor(Math.random()*left.length)])}
+$("#bHint").onclick=hint;
+$("#bShow").onclick=()=>{const a=S[cur];shown=true;$$(".hn").forEach(x=>x.remove());a.sp.forEach((_,j)=>{if(!found.has(j))ring("mk rv",j)});render()};
+$("#bGoAns").onclick=()=>toAns();
+function toAns(){rev=true;done.add(cur);save();render();playClip()}
+$("#bBack").onclick=()=>back();
+function back(){rev=false;stage.classList.remove("big");try{yp&&yp.pauseVideo()}catch(e){}clearInterval(tm);render()}
+function renderAns(){const a=S[cur];
+ $("#seal b").textContent=a.date.replace(/（.*$/,"");$("#seal span").textContent=a.loc;
+ const t=$("#ttl");t.textContent=a.t;fitText(t,74,40);
+ $("#fact div").textContent=a.what;$("#imp div").textContent=a.impact;$("#talk div").textContent=a.talk;
+ fitText($("#fact div"),32,20);fitText($("#imp div"),32,20);fitText($("#talk div"),34,22);
+ $("#vsrc").textContent="影片：YouTube〈"+a.vt+"〉";fitText($("#vsrc"),20,13);$("#bNx").textContent=cur===S.length-1?"回目錄 ▶":"下一題 ▶";stv()}
+$("#bNx").onclick=()=>next();
+function next(){if(cur===S.length-1)home();else open(cur+1)}
+function stv(){$('#stv').textContent='起播 '+fmt(ST(cur))}
+function shift(d){if(!rev)return;const a=S[cur];off[a.yt]=(off[a.yt]||0)+d;if(ST(cur)===0)off[a.yt]=-a.st;localStorage.setItem(K+'off',JSON.stringify(off));stv();playClip()}
+/* YouTube */
+let ytReady=null,yp=null,ypOK=0,ypId="",pend=null,tm=0,wd=0,sk=0;
+function api(){return ytReady||(ytReady=new Promise((res,rej)=>{window.onYouTubeIframeAPIReady=()=>res();const t=document.createElement("script");t.src="https://www.youtube.com/iframe_api";t.onerror=()=>{ytReady=null;rej()};document.head.appendChild(t)}))}
+setTimeout(()=>api().catch(()=>{}),300);
+function kill(){clearInterval(tm);clearTimeout(wd);pend=null;if(yp){try{yp.destroy()}catch(e){}}yp=null;ypOK=0;ypId="";$("#vid").innerHTML="";$("#msg").style.display="none"}
+function note(t){$("#msg").style.display="block";$("#msg").textContent=t}
+function prep(a){if(yp&&ypId===a.yt)return;kill();ypId=a.yt;api().then(()=>{if(ypId!==a.yt||yp)return;$("#vid").innerHTML="<div></div>";
+ yp=new YT.Player($("#vid").firstChild,{videoId:a.yt,width:"100%",height:"100%",playerVars:{start:ST(cur),controls:1,rel:0,playsinline:1},events:{
+  onReady:()=>{ypOK=1;if(pend){const g=pend;pend=null;g()}},
+  onError:()=>note("這支影片放不出來，請按「下一題」")}})}).catch(()=>{ypId="";note("連不上 YouTube，請檢查網路")})}
+function playClip(){const a=S[cur];$("#msg").style.display="none";
+ const run=()=>{try{yp.unMute();yp.setVolume(100)}catch(e){}sk=Date.now();const t0=ST(cur);yp.seekTo(t0,true);yp.playVideo();clearInterval(tm);clearTimeout(wd);
+  wd=setTimeout(()=>{if(!yp||!yp.getPlayerState||!rev)return;const ps=yp.getPlayerState();if(ps!==1&&ps!==3)note("▶ 沒有自動播放？請點一下影片中間的播放鈕")},3000);
+  tm=setInterval(()=>{if(!yp||!yp.getCurrentTime||Date.now()-sk<2000)return;if(yp.getCurrentTime()>=t0+a.len){yp.pauseVideo();clearInterval(tm)}},250)};
+ if(yp&&ypOK)run();else{pend=run;prep(a)}}
+$("#bRe").onclick=()=>{if(rev)playClip()};
+$("#bEar").onclick=()=>shift(-5);$("#bLate").onclick=()=>shift(5);$("#bBig").onclick=()=>stage.classList.add("big");$("#small").onclick=()=>stage.classList.remove("big");
+/* 放大文字 */
+function zoomTxt(t){const z=$("#zt");z.textContent=t;$("#zoom").classList.add("on");fitText(z,110,40)}
+function zoomOff(){$("#zoom").classList.remove("on")}
+$("#zoom").onclick=zoomOff;
+$("#fact").onclick=()=>zoomTxt(S[cur].what);$("#imp").onclick=()=>zoomTxt(S[cur].impact);$("#talk").onclick=()=>zoomTxt(S[cur].talk);$("#scene").onclick=()=>zoomTxt(S[cur].scene);
+$("#ttl").onclick=()=>zoomTxt(S[cur].t+"\n"+S[cur].date);
+addEventListener("keydown",e=>{
+ if($("#zoom").classList.contains("on")){zoomOff();e.preventDefault();return}
+ if(!$("#play").classList.contains("on")){if($("#home").classList.contains("on")&&(e.key===" "||e.key==="Enter")){e.preventDefault();open(nextUndone())}else if(e.key==="Escape")home();return}
+ const k=e.key;
+ if(k===" "||k==="ArrowRight"||k==="Enter"){e.preventDefault();if(rev)next();else{const a=S[cur];if(found.size===a.sp.length||shown)toAns();else hint()}}
+ else if(k==="ArrowLeft"){e.preventDefault();if(rev)back()}
+ else if(k==="Escape"){if(stage.classList.contains("big"))stage.classList.remove("big");else home()}
+ else if(!rev&&(k==="h"||k==="H"))hint()
+ else if(rev&&(k==="r"||k==="R"))playClip()
+ else if(rev&&k==="[")shift(-5)
+ else if(rev&&k==="]")shift(5)
+ else if(rev&&(k==="f"||k==="F"))stage.classList.toggle("big")});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if($("#play").classList.contains("on")){fitText($("#scene .tx"),44,28);render()}});
+home();
+</script></body></html>
