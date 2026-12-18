@@ -7,4 +7,4 @@
   - `python3 work/verify.py`：獨立驗證，每張圖所有差異像素都在熱區內、每個熱區都有真實差異（目前 12/12 ALL OK）
   - work/check/*.jpg：左右對照＋紅圈檢查圖
 - 影片：12 支都在內建瀏覽器實測可嵌入播放（2026-12-18）；刑法一百條原主片 aRvdXItMLuU（台視）嵌入會被擋，已換華視專題 xrc8EsyTNKs 648 秒起
-- 尚未上線、未做宣傳圖、未發文
+- 已上線 https://mattsue1003.github.io/democracy-spot-diff/（2026-12-18）；未做宣傳圖、未發文
